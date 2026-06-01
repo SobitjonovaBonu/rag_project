@@ -1,0 +1,8 @@
+openai
+chainlit
+chromadb
+pypdf
+python-dotenv
+requests
+sentence-transformers
+anthropic
